@@ -1,0 +1,1 @@
+import mongoose from'mongoose';const schema=new mongoose.Schema({user:{type:mongoose.Schema.Types.ObjectId,ref:'User',required:true},template:{type:String,required:true},data:{type:Object,required:true}},{timestamps:true});export default mongoose.model('Resume',schema);

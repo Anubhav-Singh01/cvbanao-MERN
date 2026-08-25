@@ -1,0 +1,1 @@
+import jwt from'jsonwebtoken';import User from'../models/User.js';export default async(req,res,next)=>{try{let token=req.headers.authorization?.split(' ')[1];if(!token)throw 0;let d=jwt.verify(token,process.env.JWT_SECRET);req.user=await User.findById(d.id);if(!req.user)throw 0;next()}catch{res.status(401).json({message:'Please log in to continue'})}};

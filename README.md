@@ -5,7 +5,7 @@ An original resume-builder interface inspired by the *workflow* of modern CV bui
 ## Run it
 
 ```powershell
-cd C:\Users\ASUS\OneDrive\Dokumen\Projects\cv-banao
+cd cv-banao
 npm install
 npm run dev
 ```
